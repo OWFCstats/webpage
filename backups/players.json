@@ -440,6 +440,14 @@
     "in_chat": false
   },
   {
+    "id": "8c62ad41-6177-47f4-820c-e21ddfc0adf8",
+    "name": "Reuben",
+    "position": "DEF",
+    "status": "active",
+    "created_at": "2026-11-29T14:23:39.237636+00:00",
+    "in_chat": false
+  },
+  {
     "id": "76b8d60e-5cbe-4a85-8c54-621513bf8044",
     "name": "Richard Byers",
     "position": "DEF",
