@@ -7,7 +7,7 @@
 -- first (delete from season_status, season_awards, league_rows, appearances,
 -- matches, players, teams — that order) and then running this.
 --
--- Taken 2026-11-30T15:22:04.255Z
+-- Taken 2026-12-03T03:46:16.972Z
 
 insert into public.teams ("id", "name", "short_name", "slug", "is_club", "pitch_name", "pitch_address", "postcode", "map_url", "notes", "created_at") values
   ('02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 'Old Bradfieldians II', null, 'old-bradfieldians-ii', false, 'Ground 1', 'Kings House Sports Ground, RIVERSIDE DRIVE, LONDON W4 2SP', 'W4 2SP', 'https://www.google.com/maps/place/King''s+House+School+Sports+Ground/@51.476538,-0.2561366,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48760e5e5e9b00d7:0xc0aef9bb62cccf41!8m2!3d51.476538!4d-0.2535617!16s%2Fg%2F11bwdwbq9y?entry=ttu&g_ep=EgoyMDI2MDgzMS4wIKXMDSoASAFQAw%3D%3D', null, '2026-08-13T13:45:35.91997+00:00'),
@@ -236,10 +236,10 @@ insert into public.appearances ("id", "match_id", "player_id", "started", "goals
   ('74518134-edad-47b6-b37e-997e4832a28f', '62a267c2-d5cf-4289-b781-17407d594dc5', '2cb2c5a0-d51a-4f08-aa00-3883a22e2e5f', true, 0, 0, 0, 0, false, false),
   ('411f73da-59cb-444d-896b-c04a5d7f54ca', '62a267c2-d5cf-4289-b781-17407d594dc5', '2ced7ee6-20ef-4edc-aa36-68d70a023e84', true, 0, 0, 0, 0, false, false),
   ('f333d2f8-3267-4c4e-96c3-8bec57aba017', '62a267c2-d5cf-4289-b781-17407d594dc5', '39447313-ad42-46a9-8eeb-bc0f56916e5d', true, 0, 0, 0, 0, false, false),
-  ('6af0d7b3-8647-4411-89fb-001fe7b4e6a9', '62a267c2-d5cf-4289-b781-17407d594dc5', '6627d8ec-64ba-4d39-aa84-4b7498e85435', true, 0, 0, 0, 0, false, false),
+  ('6af0d7b3-8647-4411-89fb-001fe7b4e6a9', '62a267c2-d5cf-4289-b781-17407d594dc5', '6627d8ec-64ba-4d39-aa84-4b7498e85435', true, 0, 0, 0, 0, true, false),
   ('5eb439c8-559d-4cfa-8959-caaa488b3578', '62a267c2-d5cf-4289-b781-17407d594dc5', '76794163-1369-4fc9-ac30-ba3c188a879c', true, 0, 0, 0, 0, false, false),
   ('5da250f5-a9a9-4c55-ab60-4c9481a9e6a2', '62a267c2-d5cf-4289-b781-17407d594dc5', '76b8d60e-5cbe-4a85-8c54-621513bf8044', true, 0, 0, 0, 0, false, false),
-  ('abfce567-181b-4f81-989f-da9b5f2790c9', '62a267c2-d5cf-4289-b781-17407d594dc5', '83189d45-71e9-427e-8886-b9847b2edda4', true, 1, 0, 0, 0, true, false),
+  ('abfce567-181b-4f81-989f-da9b5f2790c9', '62a267c2-d5cf-4289-b781-17407d594dc5', '83189d45-71e9-427e-8886-b9847b2edda4', true, 1, 0, 0, 0, false, false),
   ('25cb061b-4aa9-4035-8874-e489e6ee748b', '62a267c2-d5cf-4289-b781-17407d594dc5', '8c62ad41-6177-47f4-820c-e21ddfc0adf8', true, 0, 0, 0, 0, false, false),
   ('d5bfe6af-3caa-4537-9aff-2ab3b179fb97', '62a267c2-d5cf-4289-b781-17407d594dc5', '8cad1b81-ceb8-4965-817a-06a8ac21d181', true, 0, 0, 0, 0, false, false),
   ('eb590802-3481-43de-9dff-1580fe3e6b7b', '62a267c2-d5cf-4289-b781-17407d594dc5', 'b9ed2734-11d1-4d2e-a946-b102fa955772', true, 0, 0, 0, 0, false, false),
@@ -455,15 +455,15 @@ insert into public.league_rows ("id", "season", "division", "team_id", "position
   ('a2369e09-43bf-4846-8138-2379e5725736', '2025/26', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 4, 12, 5, 2, 5, 34, 24, '2026-08-24T13:02:02.133+00:00', 1, null),
   ('77bc768d-a2a7-4ee2-bbff-a2abc865f8b7', '2025/26', 'The Arthurian League Division 5', 'ef40cc79-680a-4fd5-8830-cd9d4373b356', 1, 12, 9, 2, 1, 39, 18, '2026-08-24T13:02:02.133+00:00', 0, null),
   ('469018ce-f4d5-4359-9133-f0b2e95b9244', '2025/26', 'The Arthurian League Division 5', 'f4d6f0de-5112-42d1-a9f6-b84f83eb606a', 2, 12, 9, 1, 2, 43, 23, '2026-08-24T13:02:02.133+00:00', 0, null),
-  ('4b541dad-086e-40dc-91ff-f5a1f4b19fc5', '2026/27', 'The Arthurian League Division 5', '02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 4, 6, 4, 0, 2, 20, 16, '2026-11-23T18:53:05.421+00:00', 0, 'WWWLW'),
-  ('3ade2da9-f43d-438d-832a-88e15cf942f0', '2026/27', 'The Arthurian League Division 5', '06276e0c-90ab-42f1-8462-31e9a24d8fbc', 1, 10, 8, 1, 1, 42, 13, '2026-11-23T18:53:05.421+00:00', 0, 'WWWDL'),
-  ('4e940acd-374f-47ed-b77a-3f9efd8aaef4', '2026/27', 'The Arthurian League Division 5', '2e1dbdbc-41c4-4539-822e-d5a4079b24cf', 5, 9, 1, 5, 3, 21, 23, '2026-11-23T18:53:05.421+00:00', 0, 'WDDDD'),
-  ('b245b1e0-ce26-4617-93fc-60d61672c674', '2026/27', 'The Arthurian League Division 5', '35b12114-fb3a-4a52-b2e6-58d1862cbf2d', 9, 8, 1, 1, 6, 10, 27, '2026-11-23T18:53:05.421+00:00', 0, 'LLLLL'),
-  ('af077cc7-170c-43d1-956d-53138c701762', '2026/27', 'The Arthurian League Division 5', '6cd9ce1b-dc06-4489-9bcb-da43b4fb8881', 6, 8, 2, 2, 4, 18, 21, '2026-11-23T18:53:05.421+00:00', 0, 'WLDLL'),
-  ('3152ee04-27f3-48fc-b875-d7971f959dd7', '2026/27', 'The Arthurian League Division 5', '82a990d4-7b76-44b8-9c49-18b7f026dfe7', 8, 8, 2, 0, 6, 17, 39, '2026-11-23T18:53:05.421+00:00', 0, 'LLLLW'),
-  ('64a2d6d7-7f70-46fb-bd3a-99b70deaf4ab', '2026/27', 'The Arthurian League Division 5', 'b7fa946a-7605-46d4-8450-ac5cb334b85e', 3, 8, 3, 3, 2, 27, 14, '2026-11-23T18:53:05.421+00:00', 0, null),
-  ('13025e34-7e05-48a0-b69f-965853fa9928', '2026/27', 'The Arthurian League Division 5', 'd4a97ab0-34b4-40d9-9cba-c7e7b603fc40', 2, 6, 5, 0, 1, 19, 14, '2026-11-23T18:53:05.421+00:00', 0, 'WWWWW'),
-  ('adbc7767-8690-4509-9a22-c2afcb887e26', '2026/27', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 7, 7, 3, 0, 4, 20, 27, '2026-11-23T18:53:05.421+00:00', 1, 'WWLWL')
+  ('4b541dad-086e-40dc-91ff-f5a1f4b19fc5', '2026/27', 'The Arthurian League Division 5', '02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 2, 7, 5, 0, 2, 23, 16, '2026-12-02T16:11:08.243+00:00', 0, 'WWLWW'),
+  ('3ade2da9-f43d-438d-832a-88e15cf942f0', '2026/27', 'The Arthurian League Division 5', '06276e0c-90ab-42f1-8462-31e9a24d8fbc', 1, 10, 8, 1, 1, 42, 13, '2026-12-02T16:11:08.243+00:00', 0, 'WWWDL'),
+  ('4e940acd-374f-47ed-b77a-3f9efd8aaef4', '2026/27', 'The Arthurian League Division 5', '2e1dbdbc-41c4-4539-822e-d5a4079b24cf', 6, 9, 1, 5, 3, 21, 23, '2026-12-02T16:11:08.243+00:00', 0, 'WDDDD'),
+  ('b245b1e0-ce26-4617-93fc-60d61672c674', '2026/27', 'The Arthurian League Division 5', '35b12114-fb3a-4a52-b2e6-58d1862cbf2d', 9, 9, 1, 1, 7, 10, 28, '2026-12-02T16:11:08.243+00:00', 0, 'LLLLL'),
+  ('af077cc7-170c-43d1-956d-53138c701762', '2026/27', 'The Arthurian League Division 5', '6cd9ce1b-dc06-4489-9bcb-da43b4fb8881', 5, 9, 3, 2, 4, 19, 21, '2026-12-02T16:11:08.243+00:00', 0, 'LDLLW'),
+  ('3152ee04-27f3-48fc-b875-d7971f959dd7', '2026/27', 'The Arthurian League Division 5', '82a990d4-7b76-44b8-9c49-18b7f026dfe7', 8, 9, 2, 0, 7, 17, 42, '2026-12-02T16:11:08.243+00:00', 0, 'LLLWL'),
+  ('64a2d6d7-7f70-46fb-bd3a-99b70deaf4ab', '2026/27', 'The Arthurian League Division 5', 'b7fa946a-7605-46d4-8450-ac5cb334b85e', 4, 8, 3, 3, 2, 27, 14, '2026-12-02T16:11:08.243+00:00', 0, null),
+  ('13025e34-7e05-48a0-b69f-965853fa9928', '2026/27', 'The Arthurian League Division 5', 'd4a97ab0-34b4-40d9-9cba-c7e7b603fc40', 3, 6, 5, 0, 1, 19, 14, '2026-12-02T16:11:08.243+00:00', 0, 'WWWWW'),
+  ('adbc7767-8690-4509-9a22-c2afcb887e26', '2026/27', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 7, 7, 3, 0, 4, 20, 27, '2026-12-02T16:11:08.243+00:00', 1, 'WWLWL')
 on conflict (id) do update set
   "season" = excluded."season",
   "division" = excluded."division",

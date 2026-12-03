@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:22:04.255Z",
+  "generated_at": "2026-12-03T03:46:16.972Z",
   "tables": {
     "teams": {
       "rows": 14,
@@ -15,11 +15,11 @@
     },
     "appearances": {
       "rows": 274,
-      "digest": "106eda60383015d6"
+      "digest": "9f2fe3cc48133a7d"
     },
     "league_rows": {
       "rows": 16,
-      "digest": "966eac26eaf7ea63"
+      "digest": "da3efc9f36db0b93"
     },
     "season_awards": {
       "rows": 1,
