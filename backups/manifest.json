@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T13:25:35.528Z",
+  "generated_at": "2026-12-12T19:35:48.410Z",
   "tables": {
     "teams": {
       "rows": 14,
@@ -7,19 +7,19 @@
     },
     "players": {
       "rows": 70,
-      "digest": "fa74c30b02261457"
+      "digest": "1d0020c4c2a412f1"
     },
     "matches": {
       "rows": 26,
-      "digest": "59688e5320935eb4"
+      "digest": "afdebcafc0b4e12c"
     },
     "appearances": {
-      "rows": 284,
-      "digest": "a8b442746c91a459"
+      "rows": 295,
+      "digest": "2124422cd571f447"
     },
     "league_rows": {
       "rows": 16,
-      "digest": "06324c422a2ac298"
+      "digest": "0b79a0a5c5c3cca9"
     },
     "season_awards": {
       "rows": 1,

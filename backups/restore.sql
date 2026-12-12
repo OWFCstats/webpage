@@ -7,7 +7,7 @@
 -- first (delete from season_status, season_awards, league_rows, appearances,
 -- matches, players, teams — that order) and then running this.
 --
--- Taken 2026-12-06T13:25:35.528Z
+-- Taken 2026-12-12T19:35:48.410Z
 
 insert into public.teams ("id", "name", "short_name", "slug", "is_club", "pitch_name", "pitch_address", "postcode", "map_url", "notes", "created_at") values
   ('02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 'Old Bradfieldians II', null, 'old-bradfieldians-ii', false, 'Ground 1', 'Kings House Sports Ground, RIVERSIDE DRIVE, LONDON W4 2SP', 'W4 2SP', 'https://www.google.com/maps/place/King''s+House+School+Sports+Ground/@51.476538,-0.2561366,737m/data=!3m2!1e3!4b1!4m6!3m5!1s0x48760e5e5e9b00d7:0xc0aef9bb62cccf41!8m2!3d51.476538!4d-0.2535617!16s%2Fg%2F11bwdwbq9y?entry=ttu&g_ep=EgoyMDI2MDgzMS4wIKXMDSoASAFQAw%3D%3D', null, '2026-08-13T13:45:35.91997+00:00'),
@@ -84,8 +84,8 @@ insert into public.players ("id", "name", "position", "status", "created_at", "i
   ('f5293c3d-9fc1-41c8-b58e-58edbc04a2e1', 'Max Gosby', 'DEF', 'active', '2026-11-07T13:29:22.4548+00:00', false),
   ('5936ead5-bffe-475b-9382-64ccc6cb9635', 'Maxwell Aitkin', 'MID', 'active', '2026-07-28T14:09:26.44542+00:00', true),
   ('dcba26e8-32f1-4b8d-888b-d42e65decfdb', 'Nate Morrison', null, 'active', '2026-09-29T13:34:27.967753+00:00', true),
-  ('cc213091-df8b-4030-acc4-b7c94072d32d', 'Nick Britton', 'MID', 'active', '2026-07-28T14:09:26.44542+00:00', false),
-  ('7d2f8ae7-32bc-468a-a4c6-f738fb9cfd5b', 'Oli Woodall', 'MID', 'active', '2026-07-28T14:09:26.44542+00:00', false),
+  ('cc213091-df8b-4030-acc4-b7c94072d32d', 'Nick Brittin', 'DEF', 'active', '2026-07-28T14:09:26.44542+00:00', false),
+  ('7d2f8ae7-32bc-468a-a4c6-f738fb9cfd5b', 'Oli Woodall', 'DEF', 'active', '2026-07-28T14:09:26.44542+00:00', false),
   ('2b532d6b-3741-4c2b-a02f-7328508ed71f', 'Ollie Robertson', 'GK', 'active', '2026-07-28T14:09:26.44542+00:00', true),
   ('ea8b8d9a-8308-4f37-9561-fa69bafbaae7', 'Olly Feather', 'DEF', 'active', '2026-07-28T14:09:26.44542+00:00', true),
   ('30cc5ad5-d20b-4a00-b886-9a2a8922ec76', 'Owen Gibbons', 'FWD', 'active', '2026-07-28T14:00:47.000721+00:00', true),
@@ -143,7 +143,14 @@ Confidence was high that we were looking at our first clean sheet in 2 years wit
   ('7de617f1-7f05-4408-8200-07c26e280924', '2026/27', '2026-11-14', 'Old Salopians II', 'League', 5, 5, 0, 0, 'D', 'Delayed KO due to a few late OW players. Oppo got a full training session in, must have been nervous. Turns out warming up pays off, the boys were 3-0 down in the first 15 minutes. All were corners but the boys heads were down. Will line steps up, yet again, scores from outside the box - sceptics would call it a cross. 2 minutes later a bobbling ball 10 yards inside their half popped up for skipper Gibbons, he swings his right peg and connects with outside of boot. A combination of power, curl, and precision meant that it could not be stopped. 3 keepers wouldn’t have saved it, ref and oppo applauded. The boys smelt blood and got a 3rd in quick succession. 3-3 at half time. We come out the blocks flying but concede a penalty against run of plan, never a pen and ref even apologised after. Once again, we rallied and dhaneal got his 2nd at the back post to equalise. Then it got scrappy and we conceded another penalty, very much justified this time. For a 5th time we applied the pressure and got the equaliser with 10 mins to go, Owen curling a FK from outside the box. Could have been anyone’s game and ref had to stop a lot of arguments. We almost scored the winner which was cleared off the line, they then go on the counter and 2 on 1 but skip didn’t give up, ran back and committed the most horrific challenge from behind in our box. To our amazement the ref said he got ball, clearly atoning for his horrific penalty call against us earlier. Oppo were up in arms, which was a delight to see. Come away with a point, could have been 3 and their goals were 2x penalties and 3x corners so we gave them a schooling in scoring from open play and took the moral victory.', '2026-10-27T10:12:14.799616+00:00', 'H', false, '2e1dbdbc-41c4-4539-822e-d5a4079b24cf', '10:00:00'),
   ('62a267c2-d5cf-4289-b781-17407d594dc5', '2026/27', '2026-11-28', 'Old Cheltonians', 'Cup', 2, 3, 0, 0, 'L', 'A heartbreaking exit from the cup. Led twice but lost 3-2. Very evenly matched teams and the spectacle of heavy rain under the lights made it feel like the fates were lining up to give us our first cup win in 3 years. Alas, the chaos factor of the weather meant we weren’t able to close it out, but the trench warfare nature of the game made it a privilege to be a part of. You can keep your sunny September days. Proper football match. It would be remiss of me not to compliment the skipper on his outside-the-box volley; keeper blamed himself, punching the post in frustration and breaking his hand in the process (fool), but no one was saving a shot with such power, placement, and prowess. Maybe that’s why I enjoyed the game so much. Although the magic of the cup is no more, we now have the opportunity to lock into our promotion charge. Focus now turns to the 11am kickoff at Merchant Taylor’s school next week. Their league position would suggest they’re guff so make yourself available, get yourself a goal, and get the boys a big win. Finally a shoutout to Owen and Ollie, you couldn’t have picked a worse day for your ultra. Hope it’s going well and let us know how it went. On on.', '2026-11-09T17:26:01.74824+00:00', 'H', false, 'ef40cc79-680a-4fd5-8830-cd9d4373b356', '14:00:00'),
   ('0ae5c543-4ced-4783-acbf-87a1362d5ad1', '2026/27', '2026-12-05', 'Old Merchant Taylors II', 'League', 0, 2, 0, 0, 'L', null, '2026-11-09T17:26:28.683974+00:00', 'A', false, '82a990d4-7b76-44b8-9c49-18b7f026dfe7', '10:00:00'),
-  ('b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '2026/27', '2026-12-12', 'Old Oundelians', 'League', null, null, 0, 0, null, null, '2026-11-09T17:26:49.042616+00:00', 'H', false, 'eccf9c51-e927-46b6-8827-ff01705b3da9', '10:00:00')
+  ('b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '2026/27', '2026-12-12', 'Old Oundelians', 'League', 2, 1, 0, 0, 'W', 'Rocking up on a chilly Saturday morning spirits were high as 2 minutes before the game oppo was still yet to show face. Having scraped a solid 12 together thanks to some clutch ringers from Maxwell and Hugh we looked set for a good game. 
+
+Pitch was its usual slushy nature but from early on we were able to string some good pieces of play together and felt completely in control. This continuous pressure eventually led to a beauty of a long ranger for @⁨Tom⁩ first of the day, dropping in off the bar. 
+From there on out we felt pretty comfortable but couldn’t find that second goal. 
+Into the second half the conditions started to worsen and it started to become scrappy. Completely against the run of play the oppo were able to slip a free kick in and bring them very unjustly level. 
+The lads didn’t back down and with 5 minutes to go a long ball up controlled expertly by @⁨Hugh Grindon⁩ and flicked over his head left Tom 1-1 with a lot to do. But did he do it well, only two touches needed from the halfway line dealing with a bobbling ball he took the shot early and slotted it coolly past the keeps. 
+A few scares in the last minute or two as they threw there keeper up for some set pieces but we held out strong and fully deservedly walk away with the 3 points. 
+Huge performances all round to get us back to winning ways and a perfect way to send us into Christmas and New Years before we get back on it in January.', '2026-11-09T17:26:49.042616+00:00', 'H', false, 'eccf9c51-e927-46b6-8827-ff01705b3da9', '10:00:00')
 on conflict (id) do update set
   "season" = excluded."season",
   "date" = excluded."date",
@@ -377,6 +384,17 @@ insert into public.appearances ("id", "match_id", "player_id", "started", "goals
   ('0a3a6ad4-fa0e-4c11-b787-c86b145fe4e2', '9507d28a-5a40-4909-b8cf-00b7fbdf67a3', 'c4ffcc42-df0d-4911-8843-7dec359d34be', true, 0, 1, 0, 0, false, false),
   ('cae5b834-7f5e-4b08-b5fa-b7a03e31faf1', '9507d28a-5a40-4909-b8cf-00b7fbdf67a3', 'c6b4bf14-c88d-4ce1-9164-72a84d9b8ef5', true, 0, 0, 0, 0, false, false),
   ('002e022a-4c69-4fdd-87ea-834567c8b3bd', '9507d28a-5a40-4909-b8cf-00b7fbdf67a3', 'f67c4a3c-4f6f-41fe-aa9a-142bb7e6e87a', true, 1, 0, 0, 0, true, false),
+  ('86619062-04dc-4c0b-a438-ce02daf20fd0', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '10eafed3-5c60-4f94-a097-a23ab83a5fb6', true, 0, 0, 0, 0, false, false),
+  ('1570a573-da71-473a-a9bc-b5fe69a30f2c', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '12c65343-1056-4ab7-8e34-71719546be60', true, 2, 0, 0, 0, true, false),
+  ('a82d2a20-04f5-430a-9e47-e4a82c3fe5a0', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '2cb2c5a0-d51a-4f08-aa00-3883a22e2e5f', true, 0, 1, 0, 0, false, false),
+  ('b0dc7e0f-2cba-4859-92d6-6c6fb9505f74', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '30cc5ad5-d20b-4a00-b886-9a2a8922ec76', true, 0, 0, 0, 0, false, false),
+  ('46bb7c3a-7845-4ec8-826a-fe0662cdadab', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '334fa9e4-25c9-4b93-b5fc-dba9004ad81f', true, 0, 0, 1, 0, false, false),
+  ('c6cf8492-16b5-4de4-b475-005393faabff', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '5936ead5-bffe-475b-9382-64ccc6cb9635', true, 0, 1, 0, 0, false, false),
+  ('c5605100-135a-41c7-b8d0-e6ab31b6c143', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '5a424794-81ae-4345-b717-d88f3d8bf2d9', true, 0, 0, 0, 0, false, false),
+  ('f5f5de68-ba6b-4f0b-ba6a-bdc78903044c', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '76b8d60e-5cbe-4a85-8c54-621513bf8044', true, 0, 0, 0, 0, false, false),
+  ('c19b86b0-2035-4d26-a1a6-14c7f0ce6540', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', '7d2f8ae7-32bc-468a-a4c6-f738fb9cfd5b', true, 0, 0, 0, 0, false, false),
+  ('52747087-e7aa-48c6-ae7d-a00593a51c22', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', 'cc213091-df8b-4030-acc4-b7c94072d32d', true, 0, 0, 0, 0, false, false),
+  ('aa1be3b4-3a69-4cb2-92b9-f2c841a13ef9', 'b6c356f2-7ac0-4ccc-86fa-19d6296a7815', 'e99edf53-0e74-4d70-a68e-f10946b0e2dc', true, 0, 0, 0, 0, false, false),
   ('84fab344-6397-42c9-b87f-306269c2bbd2', 'b9a3726b-d23d-4917-bfe4-cfc1b53af31f', '284db1a6-3396-45bd-ab9e-81e5af4648f9', true, 0, 0, 0, 0, false, false),
   ('1ef44f30-f473-4ab9-9981-8e3fa4535cef', 'b9a3726b-d23d-4917-bfe4-cfc1b53af31f', '2cb2c5a0-d51a-4f08-aa00-3883a22e2e5f', true, 0, 0, 0, 0, false, false),
   ('4fbd7572-2231-4691-acd9-758d6295dc3c', 'b9a3726b-d23d-4917-bfe4-cfc1b53af31f', '30cc5ad5-d20b-4a00-b886-9a2a8922ec76', true, 1, 0, 0, 0, false, false),
@@ -465,15 +483,15 @@ insert into public.league_rows ("id", "season", "division", "team_id", "position
   ('a2369e09-43bf-4846-8138-2379e5725736', '2025/26', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 4, 12, 5, 2, 5, 34, 24, '2026-08-24T13:02:02.133+00:00', 1, null),
   ('77bc768d-a2a7-4ee2-bbff-a2abc865f8b7', '2025/26', 'The Arthurian League Division 5', 'ef40cc79-680a-4fd5-8830-cd9d4373b356', 1, 12, 9, 2, 1, 39, 18, '2026-08-24T13:02:02.133+00:00', 0, null),
   ('469018ce-f4d5-4359-9133-f0b2e95b9244', '2025/26', 'The Arthurian League Division 5', 'f4d6f0de-5112-42d1-a9f6-b84f83eb606a', 2, 12, 9, 1, 2, 43, 23, '2026-08-24T13:02:02.133+00:00', 0, null),
-  ('4b541dad-086e-40dc-91ff-f5a1f4b19fc5', '2026/27', 'The Arthurian League Division 5', '02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 3, 7, 5, 0, 2, 23, 16, '2026-12-05T14:59:01.729+00:00', 0, 'WWLWW'),
-  ('3ade2da9-f43d-438d-832a-88e15cf942f0', '2026/27', 'The Arthurian League Division 5', '06276e0c-90ab-42f1-8462-31e9a24d8fbc', 1, 11, 8, 1, 2, 43, 17, '2026-12-05T14:59:01.729+00:00', 0, 'WWDLL'),
-  ('4e940acd-374f-47ed-b77a-3f9efd8aaef4', '2026/27', 'The Arthurian League Division 5', '2e1dbdbc-41c4-4539-822e-d5a4079b24cf', 7, 9, 1, 5, 3, 21, 23, '2026-12-05T14:59:01.729+00:00', 0, 'WDDDD'),
-  ('b245b1e0-ce26-4617-93fc-60d61672c674', '2026/27', 'The Arthurian League Division 5', '35b12114-fb3a-4a52-b2e6-58d1862cbf2d', 9, 9, 1, 1, 7, 10, 28, '2026-12-05T14:59:01.729+00:00', 0, 'LLLLL'),
-  ('af077cc7-170c-43d1-956d-53138c701762', '2026/27', 'The Arthurian League Division 5', '6cd9ce1b-dc06-4489-9bcb-da43b4fb8881', 5, 9, 3, 2, 4, 19, 21, '2026-12-05T14:59:01.729+00:00', 0, 'LDLLW'),
-  ('3152ee04-27f3-48fc-b875-d7971f959dd7', '2026/27', 'The Arthurian League Division 5', '82a990d4-7b76-44b8-9c49-18b7f026dfe7', 6, 10, 3, 0, 7, 19, 42, '2026-12-05T14:59:01.729+00:00', 0, 'LLWWW'),
-  ('64a2d6d7-7f70-46fb-bd3a-99b70deaf4ab', '2026/27', 'The Arthurian League Division 5', 'b7fa946a-7605-46d4-8450-ac5cb334b85e', 4, 9, 3, 3, 3, 27, 16, '2026-12-05T14:59:01.729+00:00', 0, null),
-  ('13025e34-7e05-48a0-b69f-965853fa9928', '2026/27', 'The Arthurian League Division 5', 'd4a97ab0-34b4-40d9-9cba-c7e7b603fc40', 2, 7, 6, 0, 1, 23, 15, '2026-12-05T14:59:01.729+00:00', 0, 'WWWWW'),
-  ('adbc7767-8690-4509-9a22-c2afcb887e26', '2026/27', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 8, 7, 3, 0, 4, 20, 27, '2026-12-05T14:59:01.729+00:00', 1, 'WWLWL')
+  ('4b541dad-086e-40dc-91ff-f5a1f4b19fc5', '2026/27', 'The Arthurian League Division 5', '02f0dbf5-04d6-4c07-a931-2a1b9e38670f', 2, 8, 6, 0, 2, 36, 16, '2026-12-12T16:43:33.422+00:00', 0, 'WLWWW'),
+  ('3ade2da9-f43d-438d-832a-88e15cf942f0', '2026/27', 'The Arthurian League Division 5', '06276e0c-90ab-42f1-8462-31e9a24d8fbc', 1, 11, 8, 1, 2, 43, 17, '2026-12-12T16:43:33.422+00:00', 0, 'WWDLL'),
+  ('4e940acd-374f-47ed-b77a-3f9efd8aaef4', '2026/27', 'The Arthurian League Division 5', '2e1dbdbc-41c4-4539-822e-d5a4079b24cf', 7, 10, 1, 5, 4, 21, 36, '2026-12-12T16:43:33.422+00:00', 0, 'DDDDL'),
+  ('b245b1e0-ce26-4617-93fc-60d61672c674', '2026/27', 'The Arthurian League Division 5', '35b12114-fb3a-4a52-b2e6-58d1862cbf2d', 8, 10, 2, 1, 7, 13, 29, '2026-12-12T16:43:33.422+00:00', 0, 'LLLLW'),
+  ('af077cc7-170c-43d1-956d-53138c701762', '2026/27', 'The Arthurian League Division 5', '6cd9ce1b-dc06-4489-9bcb-da43b4fb8881', 6, 9, 3, 2, 4, 19, 21, '2026-12-12T16:43:33.422+00:00', 0, 'LDLLW'),
+  ('3152ee04-27f3-48fc-b875-d7971f959dd7', '2026/27', 'The Arthurian League Division 5', '82a990d4-7b76-44b8-9c49-18b7f026dfe7', 5, 10, 3, 0, 8, 20, 45, '2026-12-12T16:43:33.422+00:00', 0, 'LWWWL'),
+  ('64a2d6d7-7f70-46fb-bd3a-99b70deaf4ab', '2026/27', 'The Arthurian League Division 5', 'b7fa946a-7605-46d4-8450-ac5cb334b85e', 4, 10, 4, 3, 3, 29, 17, '2026-12-12T16:43:33.422+00:00', 0, null),
+  ('13025e34-7e05-48a0-b69f-965853fa9928', '2026/27', 'The Arthurian League Division 5', 'd4a97ab0-34b4-40d9-9cba-c7e7b603fc40', 3, 7, 6, 0, 1, 23, 15, '2026-12-12T16:43:33.422+00:00', 0, 'WWWWW'),
+  ('adbc7767-8690-4509-9a22-c2afcb887e26', '2026/27', 'The Arthurian League Division 5', 'eccf9c51-e927-46b6-8827-ff01705b3da9', 9, 8, 3, 0, 5, 21, 29, '2026-12-12T16:43:33.422+00:00', 1, 'WLWLL')
 on conflict (id) do update set
   "season" = excluded."season",
   "division" = excluded."division",
